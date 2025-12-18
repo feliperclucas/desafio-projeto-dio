@@ -1,72 +1,112 @@
-# Desafio de Projeto – DIO  
-## Plano de Aula com Inteligência Artificial
+# Criando um Plano de Aula Interativo e Personalizado com Ecossistema de IA
 
-## Descrição do Projeto
-Este repositório foi criado para a entrega do desafio de projeto da Digital Innovation One (DIO).
+Este repositório apresenta um projeto de plano de aula que integra o uso de Inteligência Artificial no contexto educacional, com foco em personalização do aprendizado, avaliação com rúbrica e feedback automatizado.
 
-O projeto consiste na elaboração de um **Plano de Aula utilizando Inteligência Artificial**, com foco em apoiar professores no planejamento pedagógico, organização de conteúdos, definição de objetivos e criação de atividades avaliativas, de forma ética e estruturada.
+---
 
-## Objetivo do Desafio
-Aplicar os conhecimentos adquiridos durante o curso, demonstrando:
-- Compreensão do uso de IA como ferramenta educacional
-- Capacidade de estruturar um plano de aula completo
-- Uso do GitHub para versionamento e documentação de projetos
+## Tema do Projeto
+Introdução à Inteligência Artificial no Cotidiano
 
-## Plano de Aula – Uso de IA na Educação
+---
 
-### Tema da Aula
-Introdução ao uso da Inteligência Artificial no apoio ao ensino.
+## Público-Alvo
+Alunos do Ensino Fundamental II (8º e 9º ano) ou Ensino Médio, com conhecimentos básicos de tecnologia digital.
 
-### Público-Alvo
-Professores da educação básica e/ou ensino técnico.
+---
 
-### Duração
-1 aula de aproximadamente 50 minutos.
+## Duração da Aula
+1 aula de 50 minutos.
 
-### Objetivos de Aprendizagem
-- Compreender o que é Inteligência Artificial e suas aplicações na educação
-- Utilizar IA para auxiliar no planejamento de aulas
-- Refletir sobre o uso ético da IA no contexto educacional
+---
 
-### Conteúdo Programático
-- Conceitos básicos de Inteligência Artificial
-- Exemplos práticos de uso de IA na educação
-- Cuidados éticos no uso de ferramentas de IA
-- IA como apoio, não substituição do professor
+## Objetivo Geral
+Criar um plano de aula interativo e personalizado utilizando um ecossistema de Inteligência Artificial, promovendo aprendizagem significativa, pensamento crítico e uso ético da tecnologia, com apoio de ferramentas como IA conversacional, geração de conteúdo e avaliação por rúbrica.
 
-### Metodologia
-- Aula expositiva dialogada
-- Demonstração prática do uso de IA para criação de conteúdos
-- Discussão em grupo sobre vantagens e limitações da IA na educação
+---
 
-### Atividade Avaliativa
-Os participantes deverão:
-- Criar um pequeno plano de aula utilizando uma ferramenta de IA
-- Descrever como a IA foi utilizada no processo
-- Apontar cuidados éticos adotados no uso da ferramenta
+## Objetivos Específicos
+- Compreender o conceito de Inteligência Artificial  
+- Identificar aplicações da IA no cotidiano  
+- Utilizar ferramentas de IA de forma orientada  
+- Desenvolver autonomia e pensamento crítico  
+- Ser avaliado por meio de rúbrica apoiada por IA  
 
-### Avaliação
-A avaliação será baseada em:
-- Clareza dos objetivos propostos
-- Coerência do plano de aula
-- Uso responsável e ético da Inteligência Artificial
+---
 
-## Aprendizados
-Com a realização deste projeto, foi possível reforçar os seguintes aprendizados:
-- Uso consciente da Inteligência Artificial no contexto educacional
-- Importância da ética no uso de tecnologias
-- Estruturação de planos de aula claros e objetivos
-- Organização e documentação de projetos no GitHub
+## Conteúdo Programático
+- Conceito de Inteligência Artificial  
+- Aplicações da IA no dia a dia  
+- Benefícios e desafios da IA  
+- Uso ético e responsável da tecnologia  
 
-## Tecnologias Utilizadas
-- Git
-- GitHub
-- Ferramentas de Inteligência Artificial para apoio educacional
+---
 
-## 📁 Estrutura do Repositório
+## Metodologia
 
+A aula inicia com uma pergunta disparadora:  
+“Você já utilizou Inteligência Artificial hoje?”
 
-## 🚀 Conclusão
-Este desafio contribuiu para a consolidação dos conhecimentos apresentados no curso, demonstrando como a Inteligência Artificial pode ser utilizada como uma aliada no planejamento educacional, de forma responsável e eficiente.
+Uma ferramenta de IA conversacional é utilizada para responder dúvidas iniciais dos alunos, com linguagem adaptada à faixa etária.
+
+Em seguida, os alunos utilizam a IA para compreender o conceito de Inteligência Artificial por meio de explicações personalizadas, adequadas ao nível de entendimento individual.
+
+Na etapa prática, cada aluno interage com a IA para identificar exemplos de uso da Inteligência Artificial relacionados a interesses pessoais, como jogos, música, esportes ou redes sociais.
+
+Ao final, ocorre um debate orientado sobre impactos positivos e desafios da IA, e a ferramenta de IA gera um resumo personalizado da aula, reforçando os principais conceitos.
+
+---
+
+## Avaliação com Rúbrica
+
+A avaliação é formativa, contínua e baseada em rúbrica, garantindo critérios claros, justos e padronizados, com apoio da IA para análise das respostas e geração de feedback individualizado.
+
+### Rúbrica de Avaliação
+
+| Critério | Nível Básico | Nível Adequado | Nível Avançado |
+|--------|-------------|----------------|----------------|
+| Compreensão do conceito de IA | Demonstra dificuldade | Compreende o conceito | Explica e exemplifica |
+| Aplicações no cotidiano | Poucos exemplos | Bons exemplos | Criativos e variados |
+| Participação | Participação limitada | Participa ativamente | Contribui com a turma |
+| Pensamento crítico | Superficial | Demonstra reflexão | Argumentação consistente |
+
+---
+
+## Ecossistema de Inteligência Artificial Utilizado
+- IA conversacional para explicações e tira-dúvidas  
+- IA generativa para criação de exemplos, atividades e resumos  
+- IA avaliativa para aplicação de rúbrica e feedback automatizado  
+- IA adaptativa para personalização do conteúdo conforme o aluno  
+
+---
+
+## Uso Ético da Inteligência Artificial
+O uso da Inteligência Artificial ocorre de forma responsável e transparente, respeitando a privacidade dos alunos, apoiando o trabalho do professor e garantindo uma avaliação justa e consciente.
+
+---
+
+## Prompts Utilizados no Projeto
+
+Atue como um planejador educacional.
+Crie um plano de aula interativo sobre Inteligência Artificial para alunos do Ensino Fundamental II ou Ensino Médio.
+Inclua objetivos, conteúdos, metodologia, uso de IA, avaliação com rúbrica e considerações éticas.
+Use linguagem clara e acessível.
+
+Explique o que é Inteligência Artificial como se estivesse falando com um aluno de 12 anos.
+Utilize exemplos simples do cotidiano.
+Adapte a explicação para nível iniciante.
+
+Explique como a Inteligência Artificial é utilizada em áreas como jogos, música, esportes ou redes sociais.
+Use uma linguagem simples e envolvente.
+
+Crie uma rúbrica de avaliação para uma aula sobre Inteligência Artificial.
+Inclua critérios como compreensão do conceito, aplicações no cotidiano, participação e pensamento crítico.
+Utilize três níveis de desempenho.
+
+Gere um feedback personalizado para o aluno com base na avaliação da rúbrica.
+Destaque pontos fortes, pontos de melhoria e sugestões de estudo.
+Utilize um tom construtivo e motivador.
+
+## Conclusão
+Este projeto demonstra como a Inteligência Artificial pode ser integrada ao planejamento educacional de forma prática, ética e eficiente, promovendo aulas mais interativas, personalizadas e alinhadas às práticas avaliativas discutidas no curso.
 
 
